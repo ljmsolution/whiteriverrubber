@@ -135,3 +135,5 @@ thead th{font:700 15px Archivo,sans-serif;color:var(--royal)}tbody th{font-weigh
 @media(max-width:900px){.prods{grid-template-columns:1fr}}@media(max-width:800px){.fit ol{grid-template-columns:1fr}}
 
 .qf-done{background:var(--soft);border-radius:8px;padding:16px 18px;margin-top:18px}
+
+@media(min-width:901px){.hero h1{max-width:900px;margin-inline:auto}}.duo{grid-template-columns:1fr 1fr}.prod .ph.rend{background:#fff}.prod .ph.rend img{object-fit:contain;padding:28px}.rows .ph.rend{border-right:1px solid #c3ccd9}.rows .facts{margin:0}.opts.one{grid-template-columns:1fr}.opts .wide{grid-column:1/-1}@media(min-width:901px){.drop{width:max-content}.bar nav .drop a{white-space:nowrap;padding:11px 18px}}@media(max-width:900px){.duo{grid-template-columns:1fr}}@media(min-width:901px){.bar nav{max-width:930px}}@media(min-width:901px) and (max-width:1120px){.bar nav a,.dd>button{font-size:14px;gap:4px;padding-inline:0}.bar .btn{padding:0 11px}}
