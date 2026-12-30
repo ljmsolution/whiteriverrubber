@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 <div class="wrap top"><a href="index.html"><img src="wrc-logo.svg" alt="White River Rubber Company home" width="207" height="84"></a>
@@ -28,11 +28,7 @@
 <nav id="nav" aria-label="Main"><div class="dd"><button type="button" aria-expanded="false">Solid mats<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><div class="drop"><a href="mats.html#solid/4x8/12">4x8, 1/2 in</a><a href="mats.html#solid/4x8/34">4x8, 3/4 in</a><a href="mats.html#solid/4x6/12">4x6, 1/2 in</a><a href="mats.html#solid/4x6/34">4x6, 3/4 in</a><a href="mats.html#solid/cut/34">Cut to your size</a></div></div><div class="dd"><button type="button" aria-expanded="false">Honeycomb mats<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><div class="drop"><a href="mats.html#honeycomb/4x8">4x8, 3/4 in</a><a href="mats.html#honeycomb/4x6">4x6, 3/4 in</a></div></div><div class="dd"><button type="button" aria-expanded="false">Stall kits<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button><div class="drop"><a href="mats.html#kits/12x12/34">12 x 12 stall</a><a href="mats.html#kits/14x14/34">14 x 14 stall</a><a href="mats.html#kits/14x16/34">14 x 16, mare and foal</a><a href="mats.html#kits/other/34">Another size</a></div></div><a href="capabilities.html">How we make them</a><a href="uses.html">Where they go</a></nav>
 <a class="btn" href="quote.html" aria-current="page">Request a quote</a></div></div>
 <main>
-<section class="page" style="background-image:linear-gradient(#1c1f2ab3,#1c1f2ae6),url(stall-smooth.jpg);background-position:50% 50%"><div class="in"><h1>Request a quote</h1><p>Tell us the mat, the quantity and your ZIP. We will send back a price with freight.</p></div><svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:transparent"><path fill="#fff" d="M0 71V40C240 0 480 6 720 36S1200 70 1440 26V71Z"/></svg></section><section class="sec"><div class="wrap"><form action="https://formsubmit.co/info@whiteriverrubber.com" method="POST">
-<input type="hidden" name="_subject" value="White River Rubber quote request">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://whiteriverrubber.com/thanks.html">
-<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<section class="page" style="background-image:linear-gradient(#1c1f2ab3,#1c1f2ae6),url(stall-smooth.jpg);background-position:50% 50%"><div class="in"><h1>Request a quote</h1><p>Tell us the mat, the quantity and your ZIP. We will send back a price with freight.</p></div><svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="background:transparent"><path fill="#fff" d="M0 71V40C240 0 480 6 720 36S1200 70 1440 26V71Z"/></svg></section><section class="sec"><div class="wrap"><form id="qf" action="mailto:info@whiteriverrubber.com" method="post" enctype="text/plain">
 <label>Name<input id="q-name" name="Name" required autocomplete="name"></label>
 <label>Company<input id="q-company" name="Company" autocomplete="organization"></label>
 <label>Email<input id="q-email" type="email" name="email" required autocomplete="email"></label>
@@ -48,8 +44,8 @@
 <label class="full">Quantity and delivery ZIP<input id="q-quantity" name="Quantity and ZIP" placeholder="Example: 8 stall kits, ZIP 47302"></label>
 <label class="full">What do you need?<textarea id="q-message" name="Message" required></textarea></label>
 <div class="full"><button class="btn" type="submit">Send request</button></div>
-</form><p style="text-align:center;margin:32px 0 0">Rather talk? Call <a href="tel:+19302782237">(930) 278-2237</a></p></div></section>
+</form><p class="qf-done" id="qf-done" role="status" hidden>Your email app should be open with your request filled in. Press send there to finish. If nothing opened, email <a href="mailto:info@whiteriverrubber.com">info@whiteriverrubber.com</a> or call <a href="tel:+19302782237">(930) 278-2237</a>.</p><p style="text-align:center;margin:32px 0 0">Rather talk? Call <a href="tel:+19302782237">(930) 278-2237</a> or email <a href="mailto:info@whiteriverrubber.com">info@whiteriverrubber.com</a></p></div></section>
 </main>
 <footer><div class="wrap"><div><h3>White River Rubber Company</h3><p>1001 S Council St<br>Muncie, IN 47302</p></div><div><h3>Contact us</h3><p><a href="tel:+19302782237">(930) 278-2237</a><br><a href="mailto:info@whiteriverrubber.com">info@whiteriverrubber.com</a></p></div><div><h3>Our company</h3><p>A product label of <a href="https://ljmsolution.com">L &amp; J Manufacturing Solutions</a><br><a href="https://rubbercompression.com">LJMS compression equipment</a></p></div><p class="end">© 2026 White River Rubber Company</p></div></footer>
-<script src="site.js"></script>
+<script src="site.js?v=2"></script>
 </body></html>

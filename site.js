@@ -29,4 +29,7 @@ const jump=()=>{const h=location.hash.slice(1).split('/'),c=document.getElementB
 if(document.querySelector('.rows')){jump();addEventListener('hashchange',jump);addEventListener('load',jump)}
 // quote.html#m2/3%2F4%20in picks the product and fills in the details
 const p=document.getElementById('product');
-if(p){const pick=()=>{const k=/^#m(\d+)(?:\/(.*))?$/.exec(location.hash);if(!k)return;const o=[...p.options].find(o=>o.dataset.m===k[1]);if(o)o.selected=true;if(k[2])document.getElementById('q-details').value=decodeURIComponent(k[2])};pick();addEventListener('hashchange',pick)}}
+if(p){const pick=()=>{const k=/^#m(\d+)(?:\/(.*))?$/.exec(location.hash);if(!k)return;const o=[...p.options].find(o=>o.dataset.m===k[1]);if(o)o.selected=true;if(k[2])document.getElementById('q-details').value=decodeURIComponent(k[2])};pick();addEventListener('hashchange',pick)}
+const f=document.getElementById('qf');
+if(f)f.addEventListener('submit',e=>{e.preventDefault();const b=[...new FormData(f)].filter(x=>x[1].trim()).map(x=>(x[0]==='email'?'Email':x[0])+': '+x[1].trim()).join('\r\n');
+location.href='mailto:info@whiteriverrubber.com?subject='+encodeURIComponent('White River Rubber quote request')+'&body='+encodeURIComponent(b);document.getElementById('qf-done').hidden=false});}
